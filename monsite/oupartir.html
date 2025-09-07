@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="icon.png" type="image/png">
+    <!-- Bootstrap Icons (remplace Font Awesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Ou partir ?</title>
+  </head>
+  <body>
+    <header class="back container-fluid">
+      <!-- bg-dark pour le fond sombre, py-3 pour le padding -->
+      <nav class="navbar navbar-expand-lg navbar-dark container">
+        <!-- container pour centrer -->
+        <a class="navbar-brand fs-2 fw-bold" href="evaneos.html">evaneos</a>
+        <!-- fs-2 = taille de police -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <!-- Partie gauche -->
+            <li class="nav-item">
+              <a class="nav-link" href="destinations.html">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="oupartir.html">Où partir?</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosengagements.html">Nos engagements</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <!-- Partie droite -->
+            <li class="nav-item">
+              <button
+                class="nav-link back"
+                href="monespacepersonnel.html"
+                data-bs-toggle="modal"
+                data-bs-target="#monespace"
+              >
+                <i class="bi bi-person-circle"></i> Mon espace
+              </button>
+              <div
+                class="modal fade"
+                id="monespace"
+                tabindex="-1"
+                aria-labelledby="exampleModalLabel"
+                aria-hidden="true"
+              >
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fw-bold pb-2" id="monespace">
+                        Connexion
+                      </h1>
+                      <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                      ></button>
+                    </div>
+                    <div class="modal-body align-items-column container">
+                      <div class="text-center pb-4">
+                        <button class="px-5 pt-3 border">
+                          <i class="bi bi-google"></i>
+                          <a
+                            href="https://accounts.google.com"
+                            class="fw-semibold text-decoration-none text-dark"
+                            target="_blank"
+                            >Se connecter avec Google</a
+                          >
+                        </button>
+                        <div class="pt-4">
+                          <button class="px-5 pt-3 border">
+                            <i class="bi bi-apple"></i>
+                            <a
+                              href="https://appleid.apple.com"
+                              class="fw-semibold text-decoration-none text-dark"
+                              target="_blank"
+                              >Se connecter avec Apple</a
+                            >
+                          </button>
+                        </div>
+                      </div>
+                      <div class="pb-3">
+                        <label
+                          for="email"
+                          class="form-label fw-bold"
+                          name="email"
+                          >Email</label
+                        ><br />
+                        <input
+                          id="email"
+                          type="email"
+                          class="form-control"
+                          placeholder="E-mail"
+                        />
+                      </div>
+                      <div class="pb-1">
+                        <label
+                          for="password"
+                          class="form-label fw-bold"
+                          name="motdepasse"
+                          >Mot de passe</label
+                        ><br />
+                        <input
+                          type="password"
+                          id="password"
+                          class="form-control"
+                          placeholder="Mot de passe"
+                        />
+                      </div>
+                      <div class="pb-3">
+                        <input
+                          type="checkbox"
+                          id="checkbox"
+                          checked="checked"
+                        />
+                        <label for="checkbox" class="form-label" name="checkbox"
+                          >Se souvenir de moi</label
+                        >
+                        <a
+                          href=""
+                          class="text-success"
+                          style="padding-left: 150px"
+                          >Mot de passe oublié ?</a
+                        >
+                      </div>
+                      <div class="pb-5">
+                        <button class="btn btn-warning col-12">
+                          Se connecter
+                        </button>
+                      </div>
+                      <div class="text-center">
+                        Nouveau sur Evaneos ?<a href="" class="text-success"
+                          >Inscrivez-vous ?</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <section>
+      <div
+        class="position-absolute  text-center col-12 mx-auto py-5 my-5"
+      >
+        <div class="fs-1 fs-xs-5 fw-bold text-white">
+          Ou partir en voyage ?
+        </div>
+        <div>
+          <button class="btn btn-warning fs-xs-5">
+            <a
+              class="text-decoration-none text-dark"
+              >Inspirer-moi</a
+            >
+          </button>
+        </div>
+      </div>
+      <img src="voyager.jpg" alt="le voyage" class="img-fluid" />
+    </section>
+    <section class="container pb-3">
+      <!--Choisir sa ...-->
+      <div class="fs-1 fw-bold pt-4 pb-3 border-bottom">
+        Choisir sa destination vacances
+      </div>
+      <div class="fs-3 pt-3 pb-3 fw-light border-bottom px-3">
+        Ou partir en vacances cet été, à partir du mois de Mai ?
+      </div>
+      <div class="fs-3 pt-3 pb-3 fw-light border-bottom px-3">
+        Ou partir en automne pour la Toussaint ?
+      </div>
+      <div class="fs-3 pt-3 pb-3 fw-light border-bottom px-3">
+        Ou partir en hiver ou à Noel
+      </div>
+      <div class="fs-3 pt-3 pb-3 fw-light border-bottom px-3">
+        Ou partir au printemps et à Paques
+      </div>
+    </section>
+    <section class="container">
+      <!--Ou partir selon les mois..-->
+      <div class="fs-1 fw-bold pt-4 pb-3">
+        Où partir selon les mois ? Quelle est la meilleure période ?
+      </div>
+      <div>
+        <p class="fs-4 fw-light pb-3">
+          Douze mois pour autant de raisons de voyager. Si certaines régions
+          sont à privilégier en fonction de la saison, du temps et de la météo,
+          aucune raison cependant pour rater le rendez-vous d'un voyage unique !
+          Alors, on y va ? Vers une île, un coup de cœur ou une côte sauvage !
+        </p>
+      </div>
+      <div class="row  g-lg-3 pb-5" style="gap:8px">
+        <div class="col-sm-3 position-relative">
+          <div
+            class="fs-5 px-5 bottom-0 lft fw-bold text-white position-absolute"
+          >
+            Partir en Juin
+          </div>
+          <a
+          >
+            <img
+              src="orange.avif"
+              alt="imageorange"
+              class="rounded img-fluid imge"
+            />
+          </a>
+        </div>
+        <div class="col-sm-3 position-relative">
+          <div
+            class="fs-5 px-5 bottom-0 lft fw-bold text-white position-absolute"
+          >
+            Partir en Juillet
+          </div>
+          <a
+          >
+            <img
+              src="venere.avif"
+              alt="veneration"
+              class="rounded img-fluid imge"
+            />
+          </a>
+        </div>
+        <div class="col-sm-3 position-relative">
+          <div
+            class="fs-5 px-5 bottom-0 lft fw-bold text-white position-absolute"
+          >
+            Partir en Aout
+          </div>
+          <a>
+            <img
+              src="vieulac.avif"
+              alt="vieulac"
+              class="rounded img-fluid imge"
+            />
+          </a>
+        </div>
+        <div class="col-sm-3 position-relative">
+          <div
+            class="fs-5 px-5 bottom-0 lft fw-bold text-white position-absolute"
+          >
+            Partir
+            en Septembre
+          </div>
+          <a
+          >
+            <img
+              src="bateau.avif"
+              alt="bateau"
+              class="rounded img-fluid imge"
+            />
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="container text-center">
+      <!--Ou partir en Vacances en France..-->
+      <div class="fs-1 fw-bold pt-4 pb-3">
+        Où partir en vacances en France ?
+      </div>
+      <div>
+        <p class="fs-4 fw-light pb-3">
+          Découvrir et voyage en France, c'est découvrir un pays aux
+          possibilités infinies. Des sites naturels incroyables, des régions qui
+          regorgent de monuments et de petits coins de paradis. C'est aussi un
+          voyage local, pour lequel c'est toujours la meilleure période,
+          l'occasion parfaite, pour un séjour d'une semaine ou un week-end !
+        </p>
+      </div>
+      <div class="row g-lg-3 pb-5">
+        <div class="col-sm-3">
+          <a
+          >
+            <img
+              src="pont.jpg"
+              alt="imageorange"
+              class="rounded img-fluid imge"
+            />
+          </a>
+          <div class="fs-3 fw-bold">Pays de la <br />loire</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img
+              src="chandelle.jpg"
+              alt="veneration"
+              class="rounded img-fluid imge"
+            />
+          </a>
+          <div class="fs-3 fw-bold">Ile-de-<br />France</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img
+              src="plaine.jpg"
+              alt="vieulac"
+              class="rounded img-fluid imge"
+            />
+          </a>
+          <div class="fs-3 fw-bold">Auvergne-<br />Rhone-<br />Alpes</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img src="maison.jpg" alt="bateau" class="rounded img-fluid imge" />
+          </a>
+          <div class="fs-3 fw-bold">
+            Bourgogne<br />Franche-Comté<br />et<br />Grand-Est
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container pb-4 text-center">
+      <!--Ou aller en Famille ?..-->
+      <div class="fs-1 fw-bold pt-4 pb-3">Où aller en Famille?</div>
+      <div>
+        <p class="fs-4 fw-light pb-3">
+          Voyager en famille, c'est prendre le temps de s'immerger, de visiter
+          au rythme de chacun, sans se presser ni se stresser. On écoute les
+          envies de chacun et on choisit, ensemble, son idée de destination
+          entre nature, monuments, et petit coin de paradis !
+        </p>
+      </div>
+      <div class="row pb-5 g-sm-4">
+        <div class="col-sm-3">
+          <a>
+            <img
+            src="Thailande2.jpg"
+            alt="chateau"
+            class="rounded img-fluid imge"
+          />
+          </a>
+          <div class="fs-3 fw-bold">Thaîlande</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img
+            src="grandevue.jpg"
+            alt="grandevue"
+            class="rounded img-fluid imge"
+          />
+          </a>
+          <div class="fs-3 fw-bold">Portugal</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img src="geser.jpg" alt="geser" class="rounded img-fluid imge" />
+          </a>
+          <div class="fs-3 fw-bold">Afrique du<br />Sud</div>
+        </div>
+        <div class="col-sm-3">
+          <a>
+            <img src="Chine.jpg" alt="Chine" class="rounded img-fluid imge" />
+          </a>
+          <div class="fs-3 fw-bold">Bali</div>
+        </div>
+      </div>
+    </section>
+    <section class="container px-5 py-5 text-center">
+      <!--Vous chercher d'autres idées-->
+      <div class="fs-3 fw-bold pb-3">
+        Vous chercher d'autres<br /><span style="padding-left: 40px"
+          >idées de voyage ?</span
+        >
+      </div>
+      <div class="pt-2 pb-4">
+        <button class="btn btn-warning fs-5">
+          <a class="text-decoration-none text-dark">Inspirer-moi</a></button>
+      </div>
+    </section>
+    <footer class="back pt-4">
+      <section class="text-white container-fluid pb-4 row g-4">
+        <!--NSCV footer-->
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Nos sites</h4>
+          <span>Eveanos France</span><br />
+          <span>Evaneos Deutschland</span><br />
+          <span>Evaneos España</span><br />
+          <span>Evaneos Italia</span><br />
+          <span>Evaneos Nederland</span><br />
+          <span>Evaneos Swiss</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Société</h4>
+          <span>Qui sommes nous?</span><br />
+          <span>Mentions légales</span><br />
+          <span>Rapport de transparence DSA</span><br />
+          <span>Politique des cookies</span><br />
+          <span>Utilisation des cookies</span><br />
+          <span>CGUs</span><br />
+          <span>Confidentialité</span><br />
+          <span>Tourisme responsable</span><br />
+          <span>Rapport d'impact 2023</span><br />
+          <span>Plan du site</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Communication</h4>
+          <span>Magazine</span><br />
+          <span>Partenaires</span><br />
+          <span>Presse</span><br />
+          <span>Services utiles</span><br />
+          <span>Application Iphone</span><br />
+          <span>Application Android</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Vous et nous</h4>
+          <span>Centre d'aide</span><br />
+          <span>Recrutement</span><br />
+          <span>Devenez agence locale partenaire</span><br />
+          <span>Evaneos Recruitment Services</span><br />
+        </div>
+      </section>
+      <section class=" row  pt-3 pb-4 justify-content-space-between text-center logo" style="gap:160px">
+        <!--Logosite-->
+        <div class="col-lg-3">
+          <img src="AXA.png" alt="AXA" class="img-fluid" width="80" />
+          <img src="atout-france.png" alt="atout-france" class="img-fluid" width="100" />
+        </div>
+        <div class="col-lg-3">
+          <img
+            src="entreprise_certifiacate.png"
+            alt="entreprise_certifiacate"
+            class="img-fluid"
+            width="100"
+          />
+        </div>
+        <div class="d-flex gap-3  fs-4 col-lg-3 justify-content-center">
+          <a href="https://www.facebook.com" target="_blank">
+            <i class="bi bi-facebook text-white"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank">
+            <i class="bi bi-twitter text-white"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <i class="bi bi-instagram text-white"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank">
+            <i class="bi bi-youtube text-white"></i>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank">
+            <i class="bi bi-linkedin text-white"></i>
+          </a>
+        </div>
+      </section>
+      <section class="container text-white">
+        <!--ptit c Evaneos-->
+        <div class="d-flex justify-content-end">
+          <span> © </span>
+          <em class="px-2">Evaneos</em>
+        </div>
+      </section>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

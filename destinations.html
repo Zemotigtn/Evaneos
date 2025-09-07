@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="shortcut icon" href="icon.png" type="image/png">
+    <!-- Bootstrap Icons (remplace Font Awesome) -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.0/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Destinations</title>
+  </head>
+  <body>
+    <header class="back container-fluid">
+      <!-- bg-dark pour le fond sombre, py-3 pour le padding -->
+      <nav class="navbar navbar-expand-lg navbar-dark container">
+        <!-- container pour centrer -->
+        <a class="navbar-brand fs-2 fw-bold" href="evaneos.html">evaneos</a>
+        <!-- fs-2 = taille de police -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <!-- Partie gauche -->
+            <li class="nav-item">
+              <a class="nav-link" href="destinations.html">Destinations</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="oupartir.html">Où partir?</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosengagements.html">Nos engagements</a>
+            </li>
+          </ul>
+          <ul class="navbar-nav">
+            <!-- Partie droite -->
+            <li class="nav-item">
+              <button
+                class="nav-link back"
+                href="monespacepersonnel.html"
+                data-bs-toggle="modal"
+                data-bs-target="#monespace"
+              >
+                <i class="bi bi-person-circle"></i> Mon espace
+              </button>
+              <div
+                class="modal fade"
+                id="monespace"
+                tabindex="-1"
+                aria-labelledby="exampleModalLabel"
+                aria-hidden="true"
+              >
+                <div class="modal-dialog modal-dialog-centered">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fw-bold pb-2" id="monespace">
+                        Connexion
+                      </h1>
+                      <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                      ></button>
+                    </div>
+                    <div class="modal-body align-items-column container">
+                      <div class="text-center pb-4">
+                        <button class="px-5 pt-3 border">
+                          <i class="bi bi-google"></i>
+                          <a
+                            href="https://accounts.google.com"
+                            class="fw-semibold text-decoration-none text-dark"
+                            target="_blank"
+                            >Se connecter avec Google</a
+                          >
+                        </button>
+                        <div class="pt-4">
+                          <button class="px-5 pt-3 border">
+                            <i class="bi bi-apple"></i>
+                            <a
+                              href="https://appleid.apple.com"
+                              class="fw-semibold text-decoration-none text-dark"
+                              target="_blank"
+                              >Se connecter avec Apple</a
+                            >
+                          </button>
+                        </div>
+                      </div>
+                      <div class="pb-3">
+                        <label
+                          for="email"
+                          class="form-label fw-bold"
+                          name="email"
+                          >Email</label
+                        ><br />
+                        <input
+                          id="email"
+                          type="email"
+                          class="form-control"
+                          placeholder="E-mail"
+                        />
+                      </div>
+                      <div class="pb-1">
+                        <label
+                          for="password"
+                          class="form-label fw-bold"
+                          name="motdepasse"
+                          >Mot de passe</label
+                        ><br />
+                        <input
+                          type="password"
+                          id="password"
+                          class="form-control"
+                          placeholder="Mot de passe"
+                        />
+                      </div>
+                      <div class="pb-3">
+                        <input
+                          type="checkbox"
+                          id="checkbox"
+                          checked="checked"
+                        />
+                        <label for="checkbox" class="form-label" name="checkbox"
+                          >Se souvenir de moi</label
+                        >
+                        <a
+                          href=""
+                          class="text-success"
+                          style="padding-left: 150px"
+                          >Mot de passe oublié ?</a
+                        >
+                      </div>
+                      <div class="pb-5">
+                        <button class="btn btn-warning col-12">
+                          Se connecter
+                        </button>
+                      </div>
+                      <div class="text-center">
+                        Nouveau sur Evaneos ?<a href="" class="text-success"
+                          >Inscrivez-vous ?</a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <section class="d-flex justify-content-center">
+      <!--Choississez votre destination de voyage-->
+      <div class="position-absolute pt-sm-1 pt-lg-5 mt-lg-5 mt-sm-1 centrer">
+        <span class="fs-1 fw-bold text-white">
+          Choisissez votre destination de voyage !
+          <form action="" class="container col-12 py-4">
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control bord"
+                placeholder="Où souhaitez-vous partir ?"
+              />
+              <button class="btn btn-warning fw-bold">J'y vais</button>
+            </div>
+          </form>
+        </span>
+      </div>
+      <img src="imgdestinations.jpg" alt="image" class="img-fluid"/>
+    </section>
+    <footer class="back pt-4">
+      <section class="text-white container-fluid pb-4 row g-4">
+        <!--NSCV footer-->
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Nos sites</h4>
+          <span>Eveanos France</span><br />
+          <span>Evaneos Deutschland</span><br />
+          <span>Evaneos España</span><br />
+          <span>Evaneos Italia</span><br />
+          <span>Evaneos Nederland</span><br />
+          <span>Evaneos Swiss</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Société</h4>
+          <span>Qui sommes nous?</span><br />
+          <span>Mentions légales</span><br />
+          <span>Rapport de transparence DSA</span><br />
+          <span>Politique des cookies</span><br />
+          <span>Utilisation des cookies</span><br />
+          <span>CGUs</span><br />
+          <span>Confidentialité</span><br />
+          <span>Tourisme responsable</span><br />
+          <span>Rapport d'impact 2023</span><br />
+          <span>Plan du site</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Communication</h4>
+          <span>Magazine</span><br />
+          <span>Partenaires</span><br />
+          <span>Presse</span><br />
+          <span>Services utiles</span><br />
+          <span>Application Iphone</span><br />
+          <span>Application Android</span>
+        </div>
+        <div class="col-lg-4">
+          <h4 class="fs-3 pb-2 border-bottom border-white">Vous et nous</h4>
+          <span>Centre d'aide</span><br />
+          <span>Recrutement</span><br />
+          <span>Devenez agence locale partenaire</span><br />
+          <span>Evaneos Recruitment Services</span><br />
+        </div>
+      </section>
+      <section class=" row  pt-3 pb-4 justify-content-space-between text-center logo" style="gap:160px">
+        <!--Logosite-->
+        <div class="col-lg-3">
+          <img src="AXA.png" alt="AXA" class="img-fluid" width="80" />
+          <img src="atout-france.png" alt="atout-france" class="img-fluid" width="100" />
+        </div>
+        <div class="col-lg-3">
+          <img
+            src="entreprise_certifiacate.png"
+            alt="entreprise_certifiacate"
+            class="img-fluid"
+            width="100"
+          />
+        </div>
+        <div class="d-flex gap-3  fs-4 col-lg-3 justify-content-center">
+          <a href="https://www.facebook.com" target="_blank">
+            <i class="bi bi-facebook text-white"></i>
+          </a>
+          <a href="https://twitter.com" target="_blank">
+            <i class="bi bi-twitter text-white"></i>
+          </a>
+          <a href="https://www.instagram.com" target="_blank">
+            <i class="bi bi-instagram text-white"></i>
+          </a>
+          <a href="https://www.youtube.com" target="_blank">
+            <i class="bi bi-youtube text-white"></i>
+          </a>
+          <a href="https://www.linkedin.com" target="_blank">
+            <i class="bi bi-linkedin text-white"></i>
+          </a>
+        </div>
+      </section>
+      <section class="container text-white">
+        <!--ptit c Evaneos-->
+        <div class="d-flex justify-content-end">
+          <span> © </span>
+          <em class="px-2">Evaneos</em>
+        </div>
+      </section>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

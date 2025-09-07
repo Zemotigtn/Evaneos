@@ -1,0 +1,106 @@
+body{
+    overflow-x: hidden;
+}
+.left{
+    padding-top: 250px!important;
+}
+.form{
+    z-index: 1;
+}
+@media(min-width:320px){
+    .form{
+        text-align:justify;
+        display: flex;
+        justify-content:center;
+    }
+}
+.lft{
+    left:42px;
+}
+.back{
+    background-color: #003526;
+}
+@media(min-width:344px)and(max-width:576px){
+    .imge{
+        min-width: 100vw;
+    }
+}
+@media(width:768px){
+    .imge{
+        
+    }
+}
+li a:hover{
+    color: #ffffff;
+}
+.imge:hover{
+    opacity:0.95;
+}
+footer span:hover{
+    text-decoration:underline;
+}
+.bord:hover{
+    border: 3px solid #ffe44e;
+}
+.bouton:hover{
+    background-color:#fff;
+    color:black;
+}
+.ground{
+    position: relative; /* Établit un contexte de positionnement pour le contenu absolu */
+    height: 100vh; /* Prend toute la hauteur de l'écran */
+    width: 100%;
+    overflow: hidden; /* Cache tout débordement de la vidéo */
+}
+
+.ground video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    object-fit: cover;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%); /* Centre parfaitement la vidéo */
+    z-index: -1; /* Place la vidéo derrière le contenu */
+}
+@media(max-width:1064px){
+    .centrer{
+        left:35px!important;
+    }
+}
+@media(min-width:55px)  {
+    .ground{
+    position: relative; /* Établit un contexte de positionnement pour le contenu absolu */
+    height: 100vh; /* Prend toute la hauteur de l'écran */
+    width: 100%;
+    overflow: hidden; /*Cache tout débordement de la vidéo */
+}
+ @media (max-width: 768px) {
+    .ground{
+        padding-bottom: 75vh; /* Ajustement pour très petits écrans */
+        min-height: 300px;
+    }
+ }
+  @media (max-width: 480px) {
+            .ground {
+                padding-bottom: 70vh; /* Ajustement pour très petits écrans */
+            }
+            .bouger{
+                padding-left: 6px;
+                padding-right: 6px;
+            }
+        }
+.ground video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%); /* Centre parfaitement la vidéo */
+    z-index: -1; /* Place la vidéo derrière le contenu */
+}
+}
